@@ -22,21 +22,7 @@ export async function fetchAPI(endpoint, options = {}) {
   }
 }
 
-export function get(endpoint) {
-  return axiosInstance.get(endpoint).then(response => response.data)
-}
 
-export function post(endpoint, data) {
-  return axiosInstance.post(endpoint, data).then(response => response.data)
-}
-
-export function put(endpoint, data) {
-  return axiosInstance.put(endpoint, data).then(response => response.data)
-}
-
-export function del(endpoint) {
-  return axiosInstance.delete(endpoint).then(response => response.data)
-}
 
 export async function fetchUsers() {
   try {
